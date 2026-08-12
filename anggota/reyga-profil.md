@@ -1,1 +1,1 @@
-Nama : Reyga Dwie
+Nama: Reyga Dwie Oktaviyana
